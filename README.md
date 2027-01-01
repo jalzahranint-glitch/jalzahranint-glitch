@@ -30,10 +30,15 @@ optimization, and intelligent data-driven solutions.
 
 ## Selected Projects
 
-- Centralized vs. Hash-Sharded MongoDB
-- Blockchain-Based Supply Chain
-- Netflix Data Analysis
-- Recommendation System
+| Project | Focus |
+| --- | --- |
+| [Centralized vs. Hash-Sharded MongoDB](https://github.com/jalzahranint-glitch/CSE512-Centralized-vs-Hash-Sharded-MongoDB) | Distributed database benchmarking across 100K–1M records, four shards, query latency and failover. |
+| [Blockchain-Based Supply Chain](https://github.com/jalzahranint-glitch/Blockchain-Based-Supply-Chain-Provenance-System-CSE540-group17) | Team project: Solidity smart contracts, product traceability and IoT data integrity. |
+| [Netflix Data Analysis](https://github.com/jalzahranint-glitch/Netflix-Data-Analysis) | Exploratory analysis using Python, Pandas and Matplotlib. |
+| [Recommendation System](https://github.com/jalzahranint-glitch/recommended_system) | MovieLens rating prediction using collaborative filtering and matrix factorization. |
+| [Performance Testing](https://github.com/jalzahranint-glitch/load-testing-project) | Locust workload testing and bottleneck analysis. |
+
+[View portfolio repository](https://github.com/jalzahranint-glitch/jawaher-portfolio)
 
 ## Professional Development
 
