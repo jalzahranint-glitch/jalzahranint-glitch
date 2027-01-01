@@ -1,70 +1,45 @@
 # Jawaher Alzahrani
 
-M.S. in Computer Science - Big Data Systems at Arizona State University
+### Data Engineering | Big Data Systems | Distributed Databases
 
-Interested in Machine Learning, Data Science, Data Engineering, and Big Data Systems.
-
-Based in Arizona, USA.
+M.S. Computer Science — Arizona State University
 
 ## About Me
 
-I'm a Computer Science graduate student at Arizona State University specializing in Big Data Systems.
+Passionate about scalable data systems, distributed
+databases, data engineering, and machine learning.
 
-I enjoy building data-driven projects and applying machine learning, database systems, and data analysis techniques to real-world problems.
-
-My current interests include:
-
-- Machine Learning and Predictive Modeling
-- Data Science and Data Analytics
-- Big Data Systems
-- Distributed Databases
-- Database Systems
-- Data Engineering
+My work focuses on data processing, performance
+optimization, and intelligent data-driven solutions.
 
 ## Technical Skills
 
-Programming: Python, SQL, Java
+- **Programming:** Python, SQL
+- **Data Engineering:** Apache Spark, Pandas, DuckDB
+- **Databases:** MongoDB, PostgreSQL, CockroachDB
+- **Machine Learning:** Scikit-learn
+- **Tools:** Docker, Git, GitHub
 
-Machine Learning: Scikit-learn, Classification, Regression, Clustering, Model Evaluation
+## Research & Technical Interests
 
-Data and Analytics: Pandas, NumPy, Matplotlib, Data Cleaning, Exploratory Data Analysis
-
-Databases: SQL, MongoDB, Distributed Databases
-
-Tools: Git, GitHub, VS Code, Google Colab, Docker
-
-## Featured Projects
-
-### K-Means Clustering
-
-Implemented and evaluated K-Means clustering using multiple distance measures, including Euclidean, Cosine, and Jaccard distance.
-
-### Distributed MongoDB Performance Analysis
-
-Compared centralized and hash-sharded MongoDB architectures and analyzed query performance in a distributed database environment.
-
-### Mental Health Prediction
-
-Built a machine learning project to analyze data and predict mental health-related outcomes.
-
-### Load Testing and Performance Analysis
-
-Performed API load testing using Python and Locust to analyze response time, throughput, scalability, and system bottlenecks.
-
-## Currently Learning
-
-- Advanced Machine Learning
-- Big Data Systems
-- Distributed Systems
-- Data Engineering
-- Scalable Database Technologies
-
-## Career Interests
-
-Interested in opportunities in:
-
-- Data Science
+- Distributed Database Systems
+- Big Data Processing
+- Data Architecture
+- Performance Benchmarking
 - Machine Learning
-- Data Engineering
-- Data Analytics
-- AI and Machine Learning Engineering
+
+## Selected Projects
+
+- Centralized vs. Hash-Sharded MongoDB
+- Blockchain-Based Supply Chain
+- Netflix Data Analysis
+- Recommendation System
+
+## Professional Development
+
+- IEEE Big Data 2026 — Conference Attendee
+- Graduate Studies in Big Data Systems
+
+---
+
+Building scalable and intelligent data solutions.
